@@ -1,0 +1,3 @@
+/home/hoyh/vscode/ProjectIM/connect/build/CMakeFiles/gateway.dir
+/home/hoyh/vscode/ProjectIM/connect/build/CMakeFiles/edit_cache.dir
+/home/hoyh/vscode/ProjectIM/connect/build/CMakeFiles/rebuild_cache.dir
